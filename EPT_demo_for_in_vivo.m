@@ -150,7 +150,7 @@ colormap('gray')
 colorbar; axis equal; axis off
 %% create tissue segmentations using spm
 
-segmentations = SPMsegment_tool(mweightFile, mask, outputPath, spmPath);
+segmentations = SPMsegment_tool(mweightFile, outputPath, spmPath, mask);
 %% show segmentations
 
 figure
